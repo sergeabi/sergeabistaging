@@ -35,3 +35,6 @@ Validate search intent before final titles. Start with one reviewed article per 
 
 ## Technical scope
 Static HTML pages are directly crawlable and can be maintained through GitHub PRs; no CMS or database is required yet. The landing page does not invent sample posts. Sitemap and go-live infrastructure remain separate approval tasks.
+
+## Tracking and privacy
+New public pages must include the shared `/cookies.js?v=20261220-meta-consent-v3` script (or its latest version). Do not paste a standalone Meta Pixel or noscript beacon into HTML. The shared consent script enables the Pixel only on the production hostname, after separate advertising opt-in; exclude sensitive content routes before publishing. See `META_PIXEL.md`.
